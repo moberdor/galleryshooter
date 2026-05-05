@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dogflyer</title>
+    <style>
+        @font-face {
+            font-family: 'KenneyPixel';
+            src: url('assets/Fonts/Kenney%20Pixel.ttf') format('truetype');
+        }
+        body { margin: 0; background: #1a3a5c; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: 'KenneyPixel'; }
+        #game { image-rendering: pixelated; }
+    </style>
+</head>
+<body>
+    <div id="game"></div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+    <script src="src/Title.js"></script>
+    <script src="src/Game.js"></script>
+    <script src="src/End.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
